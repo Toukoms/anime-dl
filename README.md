@@ -1,3 +1,5 @@
+> ⚠️ For now, the CLI is not working. It is under maintenance.
+
 # Anime Downloader (VoirAnime)
 
 A command-line tool to batch download anime episodes from **VoirAnime** via **Streamtape**.
